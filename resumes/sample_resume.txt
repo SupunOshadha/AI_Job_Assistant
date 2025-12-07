@@ -1,0 +1,11 @@
+Name: Supun Oshadha
+Email: supun@example.com
+
+Education:
+- BSc in Software Engineering, Open University of Sri Lanka
+
+Experience:
+- Internship at Nawala IT Division
+
+Skills:
+- Python, Java, SQL

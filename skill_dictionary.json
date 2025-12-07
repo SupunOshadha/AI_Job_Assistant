@@ -1,0 +1,5 @@
+{
+    "Software Engineer": ["Python", "Java", "Spring", "SQL", "Git"],
+    "Data Analyst": ["Python", "Excel", "SQL", "Power BI", "Statistics"],
+    "Frontend Developer": ["HTML", "CSS", "JavaScript", "React", "Tailwind"]
+}
