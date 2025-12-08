@@ -1,0 +1,11 @@
+Name: Isuru Madushan
+Email: isuru@example.com
+
+Education:
+- BSc in Computer Science, University of Moratuwa
+
+Experience:
+- QA Engineer Intern at TestWorks
+
+Skills:
+- Selenium, JUnit, Manual Testing

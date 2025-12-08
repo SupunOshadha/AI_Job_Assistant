@@ -1,0 +1,11 @@
+Name: Dilani Abeykoon
+Email: dilani@example.com
+
+Education:
+- BSc in Cybersecurity, NSBM Green University
+
+Experience:
+- Cybersecurity Analyst Intern at SecureIT
+
+Skills:
+- Networking, Linux, Firewalls

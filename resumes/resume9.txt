@@ -1,0 +1,11 @@
+Name: Chamara Ranasinghe
+Email: chamara@example.com
+
+Education:
+- BSc in Information Systems, University of Jaffna
+
+Experience:
+- Business Analyst Intern at BizSolutions
+
+Skills:
+- Excel, SQL, Documentation

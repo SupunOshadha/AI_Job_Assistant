@@ -1,5 +1,142 @@
 {
-    "Software Engineer": ["Python", "Java", "Spring", "SQL", "Git"],
-    "Data Analyst": ["Python", "Excel", "SQL", "Power BI", "Statistics"],
-    "Frontend Developer": ["HTML", "CSS", "JavaScript", "React", "Tailwind"]
+  "Software Engineer": [
+    "Python",
+    "Java",
+    "Spring",
+    "SQL",
+    "Git"
+  ],
+  "Data Analyst": [
+    "Python",
+    "Excel",
+    "SQL",
+    "Power BI",
+    "Statistics"
+  ],
+  "Frontend Developer": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Tailwind"
+  ],
+  "Backend Developer": [
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "Docker"
+  ],
+  "Mobile Developer": [
+    "Java",
+    "Kotlin",
+    "Swift",
+    "Flutter",
+    "React Native"
+  ],
+  "DevOps Engineer": [
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Terraform"
+  ],
+  "Machine Learning Engineer": [
+    "Python",
+    "TensorFlow",
+    "PyTorch",
+    "Scikit-learn",
+    "Data Preprocessing"
+  ],
+  "Cybersecurity Analyst": [
+    "Networking",
+    "Firewalls",
+    "Linux",
+    "Penetration Testing",
+    "SIEM"
+  ],
+  "Cloud Architect": [
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Kubernetes",
+    "Microservices"
+  ],
+  "Database Administrator": [
+    "SQL",
+    "Oracle",
+    "PostgreSQL",
+    "Backup",
+    "Performance Tuning"
+  ],
+  "UI/UX Designer": [
+    "Figma",
+    "Adobe XD",
+    "Wireframing",
+    "Prototyping",
+    "User Research"
+  ],
+  "Game Developer": [
+    "Unity",
+    "C#",
+    "Unreal Engine",
+    "3D Modeling",
+    "Physics Engines"
+  ],
+  "Embedded Systems Engineer": [
+    "C",
+    "C++",
+    "Microcontrollers",
+    "RTOS",
+    "Assembly"
+  ],
+  "Network Engineer": [
+    "Cisco",
+    "Routing",
+    "Switching",
+    "VPN",
+    "Network Security"
+  ],
+  "AI Researcher": [
+    "Python",
+    "Deep Learning",
+    "NLP",
+    "Mathematics",
+    "Research Writing"
+  ],
+  "Business Analyst": [
+    "Excel",
+    "SQL",
+    "Requirements Gathering",
+    "Documentation",
+    "Stakeholder Management"
+  ],
+  "Project Manager": [
+    "Agile",
+    "Scrum",
+    "Kanban",
+    "MS Project",
+    "Risk Management"
+  ],
+  "QA Engineer": [
+    "Test Automation",
+    "Selenium",
+    "JUnit",
+    "Bug Tracking",
+    "Manual Testing"
+  ],
+  "Systems Administrator": [
+    "Linux",
+    "Windows Server",
+    "Networking",
+    "Virtualization",
+    "Shell Scripting"
+  ],
+  "Full Stack Developer": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "SQL",
+    "Docker"
+  ]
 }

@@ -1,0 +1,11 @@
+Name: Kasun Silva
+Email: kasun@example.com
+
+Education:
+- BSc in Computer Science, University of Moratuwa
+
+Experience:
+- Junior Frontend Developer at WebTech
+
+Skills:
+- HTML, CSS, JavaScript

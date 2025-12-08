@@ -1,0 +1,11 @@
+Name: Malithi Samarasinghe
+Email: malithi@example.com
+
+Education:
+- BSc in Computer Engineering, University of Peradeniya
+
+Experience:
+- DevOps Intern at TechOps
+
+Skills:
+- AWS, Docker, CI/CD

@@ -1,53 +1,18 @@
 import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext
-from suitability_score import calculate_suitability
-import spacy
-import json
 import os
+import spacy
+
+import json
+from resume_analysis import extract_text, analyze_resume
+from job_analysis import extract_job_skills
+from recommendations import recommend_questions
+from suitability_score import calculate_suitability
 
 nlp = spacy.load("en_core_web_sm")
 
 with open("skill_dictionary.json") as f:
     skill_dict = json.load(f)
-
-
-def extract_text(file_path):
-    with open(file_path, "r", encoding="utf-8") as f:
-        return f.read()
-
-
-def analyze_resume(resume_text, job_title=None):
-    result = "=== Resume Analysis ===\n"
-    sections = ["Education", "Experience", "Skills", "Projects"]
-    missing_sections = [s for s in sections if s.lower() not in resume_text.lower()]
-    result += f"Missing Sections: {missing_sections if missing_sections else 'None'}\n"
-
-    if job_title and job_title in skill_dict:
-        resume_doc = nlp(resume_text)
-        words = [token.text for token in resume_doc if token.is_alpha]
-        missing_skills = [skill for skill in skill_dict[job_title] if skill.lower() not in [w.lower() for w in words]]
-        result += f"Missing Skills for {job_title}: {missing_skills if missing_skills else 'None'}\n"
-    return result
-
-
-def extract_job_skills(jd_text):
-    result = "=== Job Description Analysis ===\nKey Requirements:\n"
-    jd_words = [token.text.lower() for token in nlp(jd_text) if token.is_alpha]
-    job_skills_found = {}
-    for job, skills in skill_dict.items():
-        matched = [skill for skill in skills if skill.lower() in jd_words]
-        if matched:
-            job_skills_found[job] = matched
-    for job, skills in job_skills_found.items():
-        result += f"{job}: {skills}\n"
-    return result, job_skills_found
-
-
-def recommend_questions(missing_skills):
-    result = "\n=== Suggested Practice Questions ===\n"
-    for skill in missing_skills:
-        result += f"- Explain concepts or solve problems using {skill}\n"
-    return result
 
 
 # GUI Functions
@@ -119,7 +84,6 @@ def run_analysis():
             result += recommend_questions(missing_skills)
 
     output_text.insert(tk.END, result)
-
 
 
 # GUI Layout

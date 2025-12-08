@@ -1,0 +1,11 @@
+Name: Tharindu Weerasinghe
+Email: tharindu@example.com
+
+Education:
+- BSc in AI, University of Kelaniya
+
+Experience:
+- ML Engineer Intern at AI Labs
+
+Skills:
+- Python, TensorFlow, PyTorch

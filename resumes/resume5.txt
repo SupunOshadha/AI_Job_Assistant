@@ -1,0 +1,11 @@
+Name: Ruwan Jayasinghe
+Email: ruwan@example.com
+
+Education:
+- BSc in Software Engineering, SLIIT
+
+Experience:
+- Mobile App Developer Intern at Appify
+
+Skills:
+- Java, Kotlin, Flutter

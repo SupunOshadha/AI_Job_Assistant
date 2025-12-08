@@ -1,0 +1,11 @@
+Name: Anjali Perera
+Email: anjali@example.com
+
+Education:
+- BSc in Data Science, University of Colombo
+
+Experience:
+- Data Analyst Intern at ABC Analytics
+
+Skills:
+- Python, Excel, SQL, Power BI
